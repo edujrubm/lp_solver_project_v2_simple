@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto IO 2.0</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header class="page-header">
+            <h1>Programacion Lineal con Flask</h1>
+            <p>Version 2.0 simplificada para explicar el proyecto paso a paso.</p>
+        </header>
+
+        <section class="card">
+            <h2>1. Definir el problema</h2>
+            <div class="grid-2">
+                <label>
+                    Cantidad de variables
+                    <input type="number" id="variableCount" min="1" max="6" value="2">
+                </label>
+                <label>
+                    Cantidad de restricciones
+                    <input type="number" id="constraintCount" min="1" max="8" value="3">
+                </label>
+            </div>
+            <button id="generateButton">Generar formulario</button>
+        </section>
+
+        <section class="card" id="builder"></section>
+
+        <section class="card">
+            <h2>2. Resultados</h2>
+            <div id="results">
+                <p class="muted">Todavia no hay resultados. Genera el formulario, llena el problema y presiona resolver.</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
